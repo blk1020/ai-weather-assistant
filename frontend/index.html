@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Weather Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="brand">
+            <div class="brand-icon">☁️</div>
+
+            <div>
+                <h1>AI Weather</h1>
+                <span>Intelligent weather assistant</span>
+            </div>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            AI Online
+        </div>
+
+    </nav>
+
+
+    <!-- Hero -->
+    <section class="hero">
+
+        <p class="eyebrow">AI-POWERED WEATHER</p>
+
+        <h2>
+            Weather answers,
+            <span>made simple.</span>
+        </h2>
+
+        <p class="hero-description">
+            Ask about current conditions, forecasts,
+            storms, alerts, or anything weather related.
+        </p>
+
+    </section>
+
+
+    <!-- Search -->
+    <section class="search-card">
+
+        <div class="search-wrapper">
+
+            <span class="search-icon">⌕</span>
+
+            <input
+                id="question"
+                type="text"
+                placeholder="Ask about weather in any city..."
+                autocomplete="off"
+            >
+
+            <button id="askButton">
+                Ask AI
+                <span>→</span>
+            </button>
+
+        </div>
+
+        <div class="examples">
+
+            <span>Try:</span>
+
+            <button
+                type="button"
+                onclick="document.getElementById('question').value='What is the weather in Chennai?'"
+            >
+                Chennai weather
+            </button>
+
+            <button
+                type="button"
+                onclick="document.getElementById('question').value='Any weather alerts in New York?'"
+            >
+                New York alerts
+            </button>
+
+            <button
+                type="button"
+                onclick="document.getElementById('question').value='Weather news in London'"
+            >
+                London news
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- AI Response -->
+    <section class="response-section">
+
+        <div class="response-title">
+
+            <div class="ai-icon">
+                ✦
+            </div>
+
+            <div>
+                <h3>AI Weather Assistant</h3>
+                <p>Powered by real-time weather data and web search</p>
+            </div>
+
+        </div>
+
+
+        <div id="answer" class="answer-box">
+
+            <div class="empty-state">
+
+                <div class="empty-icon">
+                    🌤️
+                </div>
+
+                <h3>What's the weather like?</h3>
+
+                <p>
+                    Ask me about weather conditions,
+                    temperatures, forecasts or weather news.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Technology -->
+    <section class="tech-section">
+
+        <span>Built with</span>
+
+        <div class="tech">
+            LangChain
+        </div>
+
+        <div class="tech">
+            FastAPI
+        </div>
+
+        <div class="tech">
+            OpenAI
+        </div>
+
+        <div class="tech">
+            LangSmith
+        </div>
+
+        <div class="tech">
+            Tavily
+        </div>
+
+    </section>
+
+
+    <footer>
+        AI Weather Assistant · Agentic AI Portfolio Project
+    </footer>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
